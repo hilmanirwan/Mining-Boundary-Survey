@@ -1,0 +1,24 @@
+CHECK PLANNED AND OBSERVED BOUNDARY POINTS
+
+Teaching example | All values in example.csv are synthetic.
+This workflow illustrates the calculation and review process. It does not
+reproduce a client procedure or include any original field records.
+
+Inputs
+A planned point list, observed positions, station and backsight records, survey notes and a coordinate reference description. The example uses a fictional local grid in metres.
+
+Procedure
+1. Keep the planned point list read-only. Match observations by unique point ID and flag duplicates or missing points before calculating differences.
+
+2. Confirm that both lists use the same datum, projection, axis order and units. Do not subtract geographic degrees as though they were metres.
+
+3. Review the station setup and backsight check against the control record. Keep unresolved setups out of the comparison. The example assumes a consistent setup.
+
+4. Compute delta_e_mm and delta_n_mm as 1,000 times observed minus planned coordinates in metres. For P01, the northing difference is (99.96 - 100) x 1,000 = -40 mm.
+
+5. Use sqrt(delta_e_mm^2 + delta_n_mm^2) for the horizontal offset. Check P02 independently. Its offset is 13 mm.
+
+6. Record the signed differences, offset and review notes. Compare against the applicable survey specification only if it is available. Never shift the planned boundary to fit a measurement.
+
+Expected output
+A point comparison register and a list of observations to recheck. These practice offsets do not establish legal boundaries.
