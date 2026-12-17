@@ -7,6 +7,14 @@
 
 I coordinated field crews checking mining permit boundary points. I supervised backsight stakeout and reviewed geodetic GPS and total station observations for the survey report.
 
+## 📷 Field photos
+
+| Preparing a survey point | Geodetic GPS setup | Boundary marker inspection |
+|:---:|:---:|:---:|
+| [![Preparing a survey point](assets/field-setup.jpg)](assets/field-setup.jpg) | [![Geodetic GPS setup](assets/gps-receiver.jpg)](assets/gps-receiver.jpg) | [![Boundary marker inspection](assets/boundary-marker.jpg)](assets/boundary-marker.jpg) |
+
+*Original field photographs, cropped or redacted for privacy. Location metadata removed.*
+
 ## How far is an observed point from its planned position?
 
 > **Simulated example** · All values below are invented for practice. The project description above reflects my field experience.
